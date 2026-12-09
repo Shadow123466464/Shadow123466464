@@ -19,12 +19,12 @@
 
 ```text
 ╔══════════════════════════════════════════════════════════════╗
-║                     ⚔  STATUS  WINDOW  ⚔                     ║
+║                     ⚔  STATUS  WINDOW  ⚔                    ║
 ╠══════════════════════════════════════════════════════════════╣
 ║                                                              ║
 ║   NAME      : Dahen Baheeddine          [ SHADOW MONARCH ]   ║
-║   CLASS     : Software Engineer          RANK : ★ E → S ★    ║
-║   GUILD     : ESPRIT — 3rd Year Engineering                  ║
+║   CLASS     : Software Engineer          RANK : ★ E → S ★   ║
+║   GUILD     : ESPRIT — 4th Year Data Science Engineering     ║
 ║   REGION    : Tunisia                                        ║
 ║                                                              ║
 ║   TITLE     : « The One Who Debugs Alone »                   ║
@@ -35,7 +35,7 @@
 ║   VIT  ▸ Debugging Stamina    ██████████████  MAX            ║
 ║   PER  ▸ Learning Speed       ██████████████  MAX            ║
 ║                                                              ║
-║   ⚠ WARNING : This hunter grows stronger with every commit.  ║
+║   ⚠ WARNING : This hunter grows stronger with every commit. ║
 ║                                                              ║
 ╚══════════════════════════════════════════════════════════════╝
 ```
